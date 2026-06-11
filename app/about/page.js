@@ -32,7 +32,7 @@ const departments = [
         title: "In-Patient",
         description:
             "We have a twenty two bed in-patient service.",
-        image: "/pics/ward.jpg",
+        image: "/pics/ward1.jpg",
         icon: FaBed,
     },
     {
@@ -46,21 +46,21 @@ const departments = [
         title: "Consultation",
         description:
             "We are the only health facility in Bungoma County with a resident Ophthalmologist. He is one of the few vitreo-retinal specialists in Kenya and a trained Phaco-emulsification surgeon.",
-        image: "/pics/career.jpg",
+        image: "/pics/career1.jpg",
         icon: FaUserMd,
     },
     {
         title: "Theater",
         description:
             "Our theater is ultramodern with world class equipment.",
-        image: "/pics/thearter001.jpg",
+        image: "/pics/thearter0011.jpg",
         icon: FaHeartbeat,
     },
     {
         title: "Pharmacy",
         description:
             "Our pharmacy is fully stocked with an array of eye drops to meet the various needs of our clients.",
-        image: "/pics/pharmacy001.jpg",
+        image: "/pics/pharmacy0011.jpg",
         icon: FaPills,
     },
 ];
@@ -94,7 +94,7 @@ const About = () => {
 
                 {/* Background */}
                 <Image
-                    src="/pics/about3.jpg"
+                    src="/pics/about31.jpg"
                     alt="bg"
                     fill
                     className="object-fill "

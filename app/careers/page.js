@@ -175,7 +175,7 @@ export default function CareersAndTenders() {
                                     <div className="absolute inset-0 bg-[#08930c] opacity-0 group-hover:opacity-10 rounded-2xl transition" />
 
                                     <Image
-                                        src="/pics/conso.jpg"
+                                        src="/pics/conso1.jpg"
                                         alt="Samaritan Eye Hospital Careers"
                                         width={300}
                                         height={300}

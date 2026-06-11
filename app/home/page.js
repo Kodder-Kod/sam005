@@ -98,7 +98,7 @@ const services = [
   {
     title: "Inpatient Services",
     description: "Dedicated inpatient eye care with continuous medical supervision and support.",
-    image: "/pics/inpatient.jpg",
+    image: "/pics/inpatient1.jpg",
     link: "/services",
   },
   {
