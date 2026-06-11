@@ -62,7 +62,7 @@ const Navbar = () => {
                             </div>
 
                             <div className="hidden xl:block leading-tight">
-                                <h1 className="text-md ">Samaritan Eye & Retina Center</h1>
+                                <h1 className="text-sm ">Samaritan Eye & Retina Center</h1>
                                 <p className="text-[11px] text-gray-500">
                                     Eye Care with Compassion
                                 </p>
@@ -70,7 +70,7 @@ const Navbar = () => {
                         </a>
 
                         {/* LINKS */}
-                        <div className="flex items-center gap-1 ">
+                        <div className="flex items-center gap-1 text-sm ">
                             <a href="/home" className="px-4 py-2 rounded-full hover:bg-[#08930c] hover:text-white transition-all duration-300">
                                 Home
                             </a>

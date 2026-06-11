@@ -166,7 +166,7 @@ export default function CareersAndTenders() {
                             <div className="absolute w-72 h-72 bg-[#08930c] rounded-full blur-3xl bottom-[-120px] right-[-120px]" />
                         </div>
 
-                        <div className="relative w-full sm:max-w-[75%] m-auto bg-white/70 backdrop-blur-md border border-green-100 rounded-2xl sm:p-10 shadow-xl">
+                        <div className="relative w-full sm:max-w-[75%] m-auto bg-white/70 backdrop-blur-md border border-green-100 rounded-2xl p-10 shadow-xl">
 
                             <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
 
@@ -218,6 +218,8 @@ export default function CareersAndTenders() {
                                 </div>
 
                             </div>
+
+
                         </div>
                     </div>
 
@@ -467,7 +469,7 @@ export default function CareersAndTenders() {
                             <div className="absolute w-72 h-72 bg-[#08930c] rounded-full blur-3xl bottom-[-120px] right-[-120px]" />
                         </div>
 
-                        <div className="relative w-full sm:max-w-[75%] m-auto bg-white/70 backdrop-blur-md border border-green-100 rounded-2xl sm:p-10 shadow-xl">
+                        <div className="relative w-full sm:max-w-[75%] m-auto bg-white/70 backdrop-blur-md border border-green-100 rounded-2xl p-10 shadow-xl">
 
                             <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center">
 

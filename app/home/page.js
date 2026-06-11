@@ -130,7 +130,7 @@ const Homepage = () => {
 
     <div className="w-screen"  >
 
-      <div className="h-screen font-sans relative w-full">
+      <div className="sm:h-screen h-[60vh] font-sans relative w-full">
 
         {/* Background & Content Swiper */}
 

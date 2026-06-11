@@ -81,17 +81,17 @@ const Patients = () => {
 
             {/* Hero section for patients */}
 
-            <div className="bg-[#f5f7f6] h-auto p-6">
+            <div className="bg-[#f5f7f6] h-auto sm:p-6">
                 <div className="w-full sm:max-w-[90%] mx-auto bg-white rounded-2xl shadow-lg sm:p-10 border border-[#08930c]/10">
 
-                    <h2 className="text-2xl sm:text-3xl text-center font-bold text-[#08930c] mb-8">
+                    <h2 className="text-2xl sm:text-3xl text-center font-bold text-[#08930c] mb-8 mt-5">
                         Patient Guidelines
                     </h2>
 
                     <div className="grid md:grid-cols-2 gap-8 lg:gap-14 items-center">
 
                         {/* Image */}
-                        <div className="flex justify-center">
+                        <div className="flex justify-center p-2">
                             <Image
                                 src="/pics/reception.JPG"
                                 alt="Patient Instruction"
@@ -102,7 +102,7 @@ const Patients = () => {
                         </div>
 
                         {/* Text */}
-                        <div className="text-gray-700 text-[15px] leading-relaxed space-y-6">
+                        <div className="text-gray-700 text-[15px] leading-relaxed space-y-6 px-6">
 
                             {/* 1 */}
                             <div className="flex gap-3  leading-relaxed ">
