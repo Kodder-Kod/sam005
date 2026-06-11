@@ -74,7 +74,7 @@ const services = [
   {
     title: "Glaucoma Management",
     description: "Early detection, monitoring, and treatment to preserve vision and prevent damage.",
-    image: "/pics/doc5.jpg",
+    image: "/pics/doc51.jpg",
     link: "/services",
   },
   {
